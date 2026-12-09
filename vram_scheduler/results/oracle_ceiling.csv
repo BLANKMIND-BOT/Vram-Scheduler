@@ -1,0 +1,3 @@
+scheduler,mean_latency_s,total_stall_s,swap_events
+graph_aware,35.12489012330157,1191.9586785714778,355
+oracle,35.12489012330157,1191.9586785714778,355
