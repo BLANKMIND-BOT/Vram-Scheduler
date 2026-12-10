@@ -1,5 +1,0 @@
-scheduler,mean_latency_s,p50_latency_s,p95_latency_s,mean_stall_s,total_stall_s,swap_events,hit_rate,fully_hidden_rate,fully_cold_rate
-graph_aware,35.125,33.339,71.957,3.973,1191.96,355,58.0%,0.0%,17.7%
-lru,35.683,33.964,72.491,4.260,1278.00,355,58.0%,0.0%,42.0%
-static_partition,35.671,33.964,72.491,4.248,1274.40,354,58.2%,0.0%,41.8%
-reactive,35.568,33.818,72.180,4.203,1260.79,355,58.0%,0.0%,17.7%
